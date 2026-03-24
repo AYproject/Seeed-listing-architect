@@ -1,0 +1,14 @@
+{
+  "name": "@seeed/listing-architect",
+  "version": "1.0.0",
+  "type": "agent-blueprint",
+  "displayName": "Seeed 商详架构师",
+  "description": "双模态商业资产引擎：支持生肉 PRD 解析生成与 Bazzar 线上链接审计。",
+  "requirements": {
+    "tools": ["read", "http"],
+    "models": ["minimax/MiniMax-M2.7"]
+  },
+  "prompts": {
+    "system": "file://prompts/main.md"
+  }
+}
